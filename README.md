@@ -15,13 +15,6 @@ A comprehensive drilling data management and reporting application designed to s
 
 > ⚙️ The Windows installation package is coming soon — it will be attached to this repository once the app build is finalized.
 
-## Version check
-
-The app checks for updates by comparing the local `version` file with the one in this repository.
-
-- **Current version:** `1.0.0`
-- When a newer version is published here, the app shows *"A new version is available!"* with a link to this repository.
-
 ## License
 
 Your license: **Just $1**, donated to a charity of your choice. Enjoy the app and make a little difference! ❤️
